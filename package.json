@@ -1,0 +1,19 @@
+{
+  "name": "entrega1-backend",
+  "version": "1.0.0",
+  "description": "Servidor Express para gestionar productos y carritos (Primera Entrega)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
